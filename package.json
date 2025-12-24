@@ -1,0 +1,34 @@
+{
+  "name": "@plainerV/mobile",
+  "version": "0.1.0",
+  "description": "React Native версия UI Kit @plainerV/ui",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:themes": "npm run build --workspace=@plainerV/ui-themes",
+    "build:core": "npm run build --workspace=@plainerV/ui-core",
+    "build:native": "npm run build --workspace=@plainerV/ui-native",
+    "dev": "npm run dev --workspaces",
+    "type-check": "npm run type-check --workspaces",
+    "lint": "npm run lint --workspaces",
+    "test": "npm run test --workspaces",
+    "clean": "npm run clean --workspaces && rm -rf node_modules"
+  },
+  "keywords": [
+    "react-native",
+    "ui",
+    "components",
+    "typescript",
+    "theme",
+    "styled-components",
+    "design-system"
+  ],
+  "author": "VelkinVV <velkinvv@mail.ru>",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

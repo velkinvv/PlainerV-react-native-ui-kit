@@ -1,0 +1,84 @@
+{
+  "name": "@plainerV/ui-native",
+  "version": "0.1.0",
+  "description": "React Native версия UI компонентов @plainerV/ui",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "module": "dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint \"src/**/*.{ts,tsx}\" --fix --cache",
+    "lint:check": "eslint \"src/**/*.{ts,tsx}\" --cache",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "storybook": "start-storybook -p 6006",
+    "build-storybook": "build-storybook",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "react-native",
+    "ui",
+    "components",
+    "typescript",
+    "theme",
+    "styled-components",
+    "design-system"
+  ],
+  "author": "VelkinVV <velkinvv@mail.ru>",
+  "license": "MIT",
+  "dependencies": {
+    "@plainerV/ui-themes": "workspace:*",
+    "@plainerV/ui-core": "workspace:*",
+    "clsx": "^2.0.0",
+    "dayjs": "^1.11.13",
+    "react-native-reanimated": "^3.5.0",
+    "react-native-gesture-handler": "^2.13.0",
+    "@react-native-async-storage/async-storage": "^1.19.0",
+    "styled-components": "^6.1.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "^7.6.0",
+    "@storybook/addon-links": "^7.6.0",
+    "@storybook/addon-react-native-web": "^0.0.19",
+    "@storybook/builder-webpack5": "^7.6.0",
+    "@storybook/react-native": "^6.5.0",
+    "@testing-library/react-native": "^12.4.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.72.0",
+    "@types/styled-components": "^5.1.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "eslint-plugin-react": "^7.33.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-native": "^4.1.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.6.2",
+    "react": "^18.0.0",
+    "react-native": "^0.72.0",
+    "react-test-renderer": "^18.0.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-native": "^0.72.0"
+  }
+}
